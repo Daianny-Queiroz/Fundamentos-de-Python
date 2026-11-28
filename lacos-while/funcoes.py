@@ -33,3 +33,21 @@ nomeCompleto("Daianny", "Queiroz")
 def dobro(n) : 
     print(f"O dobro de {n} é {n*2}")
 dobro(5)
+
+# Função com retorno 
+def devolveLivro(livro) : 
+    return f"Devolução: {livro}"
+
+devolveLivro("Moby Dick")
+devolucao = devolveLivro("Moby Dick")
+print(devolucao)
+
+
+def dobro(n) : 
+    resultado = n * 2
+    return resultado
+
+dobroNumero = dobro(7)
+print(f"O dobro é {dobroNumero}")
+
+# Função com retorno ela guarda o valor e você pode seguir com o print.

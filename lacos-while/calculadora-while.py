@@ -1,3 +1,22 @@
+#  Funções 
+def somar(n1, n2):
+    return n1 + n2 
+
+def subtrair(n1, n2):
+    return n1 - n2 
+
+def multiplicar(n1, n2):
+    return n1 * n2 
+
+def divisao(n1, n2):
+    if n2 == 0 :
+    return("Indefinido - divisão por 0")
+
+    else:
+    resultado = n1 / n2
+    return f"Resultado da Subtração: {resultado:.2f}"
+        
+
 import os 
 os.system("cls" if os.name == "nt" else "clear")
 print()
@@ -27,28 +46,25 @@ while opcao != 0 :
         print("Soma ")
         n1 = float(input("Digite o primeiro número:  ") )
         n2 = float(input("Digite o segundo número:  ") )
-        resultado = n1 + n2
+        resultado = somar(n1, n2) #retorno da função somar
         print(f"Resultado da soma: {resultado}")
     elif opcao == 2 :
         print("Subtração")
         n1 = float(input("Digite o primeiro número:  ") )
         n2 = float(input("Digite o segundo número:  ") )
-        resultado = n1 - n2
+        resultado = subtrair(n1, n2)
         print(f"Resultado da subtração: {resultado}")            
     elif opcao == 3 :
         print("Multiplicação ")
         n1 = float(input("Digite o primeiro número:  ") )
         n2 = float(input("Digite o segundo número:  ") )
-        resultado = n1 * n2
-        print(f"Resultado da multiplicação: {resultado}")            
+        resultado = multiplicar(n1, n2)
+        print(resultado) #imprime o texto retornado da função.           
     elif opcao == 4 :
         print("Divisão ")    
         n1 = float(input("Digite o primeiro número:  ") )
         n2 = float(input("Digite o segundo número:  ") )
-        if n2 == 0 :
-            print("Indefinido - divisão por 0")
-        else:
-            resultado = n1 / n2
-            print(f"Resultado da divisão: {resultado: .2f}")  
+        resultado = divisao(n1, n2)
+        print(f"Resultado da divisão: {resultado: .2f}")  
     else:    
         print("Opção inválida")    
