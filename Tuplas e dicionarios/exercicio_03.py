@@ -14,6 +14,6 @@ agenda = {
 
 nome = input("Insira o nome de um usuário: ")
 
-telefone = agenda.get(nome, "Contato não encontrado 😢")
+telefone = agenda.get(nome, "Contato não encontrado 😢").strip().capitalize()
 
 print(telefone)
