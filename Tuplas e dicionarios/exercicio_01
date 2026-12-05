@@ -1,0 +1,23 @@
+#1. Crie uma tupla com as coordenadas (latitude, longitude) de uma cidade, desempacote em duas variáveis e mostre cada uma. 
+#Depois tente mudar um valor e explique o erro que aparece.
+
+ #São Paulo são 23°32'51" S de latitude e 46°38'10" W de longitude
+
+print("|**************************|")
+print("|         Listas           |")
+print("|         Python           |")
+print("|       Exercicio 1.0      |")
+print("|**************************|")
+
+cidade = {"23°32'51", "46°38'10"}
+
+latitude, longitude = cidade 
+ 
+# nome da variavel = valor da variavel 
+# latitude = cidade[0]
+# longitude = cidade[1]
+
+#cidade[0] = -22000 #esse codigo vai dar erro pq a tupla é constante 
+
+print("Latitude: ", latitude)
+print("Longitude: ", longitude)
